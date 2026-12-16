@@ -5,11 +5,11 @@
       "id": "aws_sns",
       "display_name": "AWS SNS",
       "description": "Publish {product} alerts and configuration changes to an Amazon SNS topic, for SMS, email and other subscribers.",
-      "latest_version": "0.4.2",
+      "latest_version": "0.4.3",
       "plugin_api_version": 3,
-      "min_app_version": "0.43.0",
-      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/aws_sns-0.4.2.zip",
-      "signature": "3e46c19e1e49699642177f0527a0dfa51a45d546e56c42e3aadae6441588bd1a1b6b58099f62fca3c888156eef71b6f8a836c79453567899d4866263d36f7c0c"
+      "min_app_version": "0.43.11",
+      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/aws_sns-0.4.3.zip",
+      "signature": "29226655783ac7dab16b5e8efb3517a3c6708f935752d7036a161500105b3eba08ff31ca42be6a0b44a3f7e939b3e05d6c22a35ba469ef3b12efed49ff31cb0c"
     },
     {
       "id": "cve_feed",
@@ -55,11 +55,11 @@
       "id": "jira",
       "display_name": "Jira",
       "description": "Raise/resolve Jira issues from {product} alerts, open issues for detected config changes, and sync {product} inventory to Jira Assets (Jira Cloud).",
-      "latest_version": "0.7.7",
+      "latest_version": "0.7.8",
       "plugin_api_version": 3,
-      "min_app_version": "0.43.0",
-      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/jira-0.7.7.zip",
-      "signature": "117d0a96f4e753e44cf3f52d782c28af9337e65b3be4787d5c57849a0180bd7e6a30a2a6c48bcb8721c8d6ebe2f6d6e1da98e9e6f4a14038204feaef29063008"
+      "min_app_version": "0.43.11",
+      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/jira-0.7.8.zip",
+      "signature": "1298242519dbac59c2dfa39738a667538bd41402deeb4fb9cbc6362377c275f2d21bae00c61999d13d6e483f4cf8f76716e0a0077f93405cb6ef6635418a790e"
     },
     {
       "id": "netbox",
@@ -85,11 +85,11 @@
       "id": "snow",
       "display_name": "ServiceNow",
       "description": "Sync {product} device inventory to the ServiceNow CMDB via the Table API, raise/resolve incidents from {product} alerts, open incidents for detected config changes, and push ServiceNow Change Request commands to {product}-managed devices.",
-      "latest_version": "0.18.8",
+      "latest_version": "0.18.9",
       "plugin_api_version": 3,
-      "min_app_version": "0.43.0",
-      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/snow-0.18.8.zip",
-      "signature": "e067646db25db9c79a011ac95cc9735bc90bf1a11504892e0b70c6433691192c276c1ee82dea477c82cad14d1c572dd73d26202f5a85e72d2c969bb4d9f23d0c"
+      "min_app_version": "0.43.11",
+      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/snow-0.18.9.zip",
+      "signature": "30e1935887147962c403a59e5c557a26f2be818a0347c5b847e716d6a5f41642d57ba6f9160c90bab26705debeec5e13139b20487d72fc52e6de74c3e07d4709"
     }
   ]
 }
