@@ -8,7 +8,7 @@
       "latest_version": "0.4.4",
       "plugin_api_version": 3,
       "min_app_version": "0.43.11",
-      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/aws_sns-0.4.4.zip",
+      "download_url": "https://raw.githubusercontent.com/LogicVein-org/lvi-sync-manager-marketplace/main/releases-rc/aws_sns-0.4.4.zip",
       "signature": "ced03da1354cb5ef4a62338cfdec481b7a99b43976c3fd858f286ae9fe45ccad0c60bb926f77ce3890fe2d6e280d57a48d2a5f6a3441bdc2117d3c0c2ed1eb0f"
     },
     {
@@ -18,7 +18,7 @@
       "latest_version": "0.4.4",
       "plugin_api_version": 3,
       "min_app_version": "0.43.11",
-      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/cve_feed-0.4.4.zip",
+      "download_url": "https://raw.githubusercontent.com/LogicVein-org/lvi-sync-manager-marketplace/main/releases-rc/cve_feed-0.4.4.zip",
       "signature": "8186b40027fdcf45faa32ca277eae5f0627844e9467b3babed7a2503eaa9791be1a21bfc91dfa7de06cc4bda91397c52d4a26a6aa007682c33bc0392d92b090a"
     },
     {
@@ -28,7 +28,7 @@
       "latest_version": "0.19.5",
       "plugin_api_version": 3,
       "min_app_version": "0.43.11",
-      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/efficientip-0.19.5.zip",
+      "download_url": "https://raw.githubusercontent.com/LogicVein-org/lvi-sync-manager-marketplace/main/releases-rc/efficientip-0.19.5.zip",
       "signature": "2089a22192c04b74b9a61993812b94d67da1ec5fddddfcadb58618544035e92f5af338b795b73f8c68e255d385559163094acd4354ccdf7c93e4137f943ecc03"
     },
     {
@@ -38,7 +38,7 @@
       "latest_version": "0.4.1",
       "plugin_api_version": 3,
       "min_app_version": "0.43.11",
-      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/file_export-0.4.1.zip",
+      "download_url": "https://raw.githubusercontent.com/LogicVein-org/lvi-sync-manager-marketplace/main/releases-rc/file_export-0.4.1.zip",
       "signature": "6c782ca4c14fdd223d1ba0de1f768bef7892c2c3a9e4aeab7ce80db880cdc89d1c26e3fa355107773a1d8dd1a517c46904dc99645b83c7f7cda3f7ff6a089e09"
     },
     {
@@ -48,7 +48,7 @@
       "latest_version": "0.7.6",
       "plugin_api_version": 3,
       "min_app_version": "0.43.11",
-      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/infoblox-0.7.6.zip",
+      "download_url": "https://raw.githubusercontent.com/LogicVein-org/lvi-sync-manager-marketplace/main/releases-rc/infoblox-0.7.6.zip",
       "signature": "c7d5a2b1209c1fb83afb1832dca35b51af2ba5b7427a470d8de0af003c64c2f94ab9ed060a46bf987cb9157de98aa815ad663af277e72b644e15203590cc8a02"
     },
     {
@@ -58,7 +58,7 @@
       "latest_version": "0.7.9",
       "plugin_api_version": 3,
       "min_app_version": "0.43.11",
-      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/jira-0.7.9.zip",
+      "download_url": "https://raw.githubusercontent.com/LogicVein-org/lvi-sync-manager-marketplace/main/releases-rc/jira-0.7.9.zip",
       "signature": "dc2dc3ff367fb0f9417199e59ef60cb3f8634cdb21ac06f8bf249967bf19cdf71c48b6bcb533b243b2b1e9322e18abdb6c74a5a73fc273e0b71e4c2b0dc8c600"
     },
     {
@@ -68,7 +68,7 @@
       "latest_version": "0.9.6",
       "plugin_api_version": 3,
       "min_app_version": "0.43.11",
-      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/netbox-0.9.6.zip",
+      "download_url": "https://raw.githubusercontent.com/LogicVein-org/lvi-sync-manager-marketplace/main/releases-rc/netbox-0.9.6.zip",
       "signature": "595b9edd86678e4a797f7ab8cb15d009bda5c59cc232ad36c2aa50d9b7d521de4de30e0b37871c1929e301354bc687892efab2ceb05ead25142591f244e9680b"
     },
     {
@@ -78,7 +78,7 @@
       "latest_version": "0.4.5",
       "plugin_api_version": 3,
       "min_app_version": "0.43.11",
-      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/phpipam-0.4.5.zip",
+      "download_url": "https://raw.githubusercontent.com/LogicVein-org/lvi-sync-manager-marketplace/main/releases-rc/phpipam-0.4.5.zip",
       "signature": "e3717c031e8680a66e0b31a4ee0fdefcbaf237e9deaa79010f934594db10634710fe8f4f50a0f6c0d2faad06860c1ae57a23602391e32c54bbd7973693c5d90c"
     },
     {
@@ -88,7 +88,7 @@
       "latest_version": "0.18.10",
       "plugin_api_version": 3,
       "min_app_version": "0.43.11",
-      "download_url": "https://raw.githubusercontent.com/lvi-jayde/lvi-sync-manager-marketplace/main/releases-rc/snow-0.18.10.zip",
+      "download_url": "https://raw.githubusercontent.com/LogicVein-org/lvi-sync-manager-marketplace/main/releases-rc/snow-0.18.10.zip",
       "signature": "217602087958fabe550124df0423535ed162a937f41839f4451097f7aef46e2b21c6294bc8fb91cc4000d35e983bf278cd73cde8d0c963b3fe7fd078f61d7b03"
     }
   ]
