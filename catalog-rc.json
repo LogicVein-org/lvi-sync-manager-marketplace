@@ -25,11 +25,11 @@
       "id": "efficientip",
       "display_name": "EfficientIP",
       "description": "Sync {product} device inventory into EfficientIP SOLIDserver IPAM via the REST API.",
-      "latest_version": "0.19.5",
+      "latest_version": "0.19.6",
       "plugin_api_version": 3,
       "min_app_version": "0.43.11",
-      "download_url": "https://raw.githubusercontent.com/LogicVein-org/lvi-sync-manager-marketplace/main/releases-rc/efficientip-0.19.5.zip",
-      "signature": "2089a22192c04b74b9a61993812b94d67da1ec5fddddfcadb58618544035e92f5af338b795b73f8c68e255d385559163094acd4354ccdf7c93e4137f943ecc03"
+      "download_url": "https://raw.githubusercontent.com/LogicVein-org/lvi-sync-manager-marketplace/main/releases-rc/efficientip-0.19.6.zip",
+      "signature": "48c89c5c0ad02ab462dec27a4572371eaa47176eda61fcefb2c0232677755f50b209d1f618460d95ee888e9498c5306462b54a6e6167bf31e2c051cf214dc602"
     },
     {
       "id": "file_export",
@@ -55,11 +55,11 @@
       "id": "jira",
       "display_name": "Jira",
       "description": "Raise/resolve Jira issues from {product} alerts, open issues for detected config changes, and sync {product} inventory to Jira Assets (Jira Cloud).",
-      "latest_version": "0.7.9",
+      "latest_version": "0.7.10",
       "plugin_api_version": 3,
       "min_app_version": "0.43.11",
-      "download_url": "https://raw.githubusercontent.com/LogicVein-org/lvi-sync-manager-marketplace/main/releases-rc/jira-0.7.9.zip",
-      "signature": "dc2dc3ff367fb0f9417199e59ef60cb3f8634cdb21ac06f8bf249967bf19cdf71c48b6bcb533b243b2b1e9322e18abdb6c74a5a73fc273e0b71e4c2b0dc8c600"
+      "download_url": "https://raw.githubusercontent.com/LogicVein-org/lvi-sync-manager-marketplace/main/releases-rc/jira-0.7.10.zip",
+      "signature": "6a2e10447b24d47c94822d23664e15715dc6846f2b2ff76dc1e42600b842f4af9d947254564e56146bfddb09d9f846fef28308285d078f56370cc4565c304102"
     },
     {
       "id": "netbox",
@@ -75,11 +75,11 @@
       "id": "phpipam",
       "display_name": "phpIPAM",
       "description": "Sync {product} device management IPs into phpIPAM addresses via the REST API.",
-      "latest_version": "0.4.5",
+      "latest_version": "0.4.6",
       "plugin_api_version": 3,
       "min_app_version": "0.43.11",
-      "download_url": "https://raw.githubusercontent.com/LogicVein-org/lvi-sync-manager-marketplace/main/releases-rc/phpipam-0.4.5.zip",
-      "signature": "e3717c031e8680a66e0b31a4ee0fdefcbaf237e9deaa79010f934594db10634710fe8f4f50a0f6c0d2faad06860c1ae57a23602391e32c54bbd7973693c5d90c"
+      "download_url": "https://raw.githubusercontent.com/LogicVein-org/lvi-sync-manager-marketplace/main/releases-rc/phpipam-0.4.6.zip",
+      "signature": "9cccd1e34718a60e917c87fa3c6b57778629d346ce7cc0d73feb6774e3150eabeed87f40c0e2ee8020baa8dfc752b1bd674be10d874fbffdc484dbafef871305"
     },
     {
       "id": "snow",
