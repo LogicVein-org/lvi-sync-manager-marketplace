@@ -65,11 +65,11 @@
       "id": "netbox",
       "display_name": "NetBox",
       "description": "Sync {product} device inventory to NetBox DCIM and IPAM via the NetBox REST API.",
-      "latest_version": "0.9.6",
+      "latest_version": "0.9.7",
       "plugin_api_version": 3,
       "min_app_version": "0.43.11",
-      "download_url": "https://raw.githubusercontent.com/LogicVein-org/lvi-sync-manager-marketplace/main/releases-rc/netbox-0.9.6.zip",
-      "signature": "595b9edd86678e4a797f7ab8cb15d009bda5c59cc232ad36c2aa50d9b7d521de4de30e0b37871c1929e301354bc687892efab2ceb05ead25142591f244e9680b"
+      "download_url": "https://raw.githubusercontent.com/LogicVein-org/lvi-sync-manager-marketplace/main/releases-rc/netbox-0.9.7.zip",
+      "signature": "1d13ed1c071d845d19f01c5ebdc8146b9098a4702cee2814734f04ed65beda78131489095bda5973af78b9669ee18e5e7d16e05a1222db7287400436ba03920f"
     },
     {
       "id": "phpipam",
