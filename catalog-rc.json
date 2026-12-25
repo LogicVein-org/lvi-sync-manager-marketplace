@@ -12,6 +12,16 @@
       "signature": "0f39a16133c648198ad498fe651c9b0a2d8696eb715f2c0d9c4bfd8a61a4684c0ea136de71159227b5183689675316fd9d578e1d0edb5fe17440c64e79aa720d"
     },
     {
+      "id": "bluecat_integrity",
+      "display_name": "BlueCat Integrity",
+      "description": "Compare {product} devices' management IPv4 addresses with one BlueCat Address Manager Configuration and report what is present, missing or ambiguous. Read-only.",
+      "latest_version": "0.1.0",
+      "plugin_api_version": 3,
+      "min_app_version": "0.43.18",
+      "download_url": "releases-rc/bluecat_integrity-0.1.0.zip",
+      "signature": "ddbbe7801e3a39fbcc1a28935da0d6ed04fa49452932dee557a5b772b519d4344cf839b03a3baa697635a529ffaf738d02d957e1f246ca802cf2e7653a4abb07"
+    },
+    {
       "id": "cve_feed",
       "display_name": "CVE Feed",
       "description": "Match LogicVein devices to cvefeed.io products and report the CVEs that apply to each, using NVD's data and the vendors' own advisories.",
