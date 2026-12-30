@@ -25,11 +25,11 @@
       "id": "cve_feed",
       "display_name": "CVE Feed",
       "description": "Match LogicVein devices to cvefeed.io products and report the CVEs that apply to each, using NVD's data and the vendors' own advisories.",
-      "latest_version": "0.4.6",
+      "latest_version": "0.4.7",
       "plugin_api_version": 3,
       "min_app_version": "0.43.11",
-      "download_url": "https://raw.githubusercontent.com/LogicVein-org/lvi-sync-manager-marketplace/main/releases-rc/cve_feed-0.4.6.zip",
-      "signature": "129b0528228e86b57403512c7d3bc9974a042a4ae6f811a6333be95f7e659c969b8c9fd9c3af0d74f30285ca0ff913a7ea83d73f1b0e8a014274f04d92661d07"
+      "download_url": "https://raw.githubusercontent.com/LogicVein-org/lvi-sync-manager-marketplace/main/releases-rc/cve_feed-0.4.7.zip",
+      "signature": "7b702e499896bbfee56fe5d32a8f1be0495dee4856eae181d63498434fe581d10649bc00e0697d61a060e22a07d7988b869345a1329e2d499edd593e8dd6f007"
     },
     {
       "id": "efficientip",
