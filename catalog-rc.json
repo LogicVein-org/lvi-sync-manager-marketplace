@@ -35,11 +35,11 @@
       "id": "efficientip",
       "display_name": "EfficientIP",
       "description": "Sync {product} device inventory into EfficientIP SOLIDserver IPAM via the REST API.",
-      "latest_version": "0.19.7",
+      "latest_version": "0.19.8",
       "plugin_api_version": 3,
       "min_app_version": "0.43.11",
-      "download_url": "https://raw.githubusercontent.com/LogicVein-org/lvi-sync-manager-marketplace/main/releases-rc/efficientip-0.19.7.zip",
-      "signature": "cf15d3430346bb5cca688264d7ab99c01432cfcff99b8c8b8f122b5cb5be348026a0a184289ed31a74821ca277d8bfa7ea34e6de3d6d0c09609ef11582af400c"
+      "download_url": "https://raw.githubusercontent.com/LogicVein-org/lvi-sync-manager-marketplace/main/releases-rc/efficientip-0.19.8.zip",
+      "signature": "e6df76001e11cf62e849431bc2fa54b3a3602d9b5f406c9462af690ad0f497ec5910ca4afecfa3d4ddd0d4f14569613f39089d4dcbb482ca0c2ed2704b74aa0a"
     },
     {
       "id": "file_export",
@@ -55,31 +55,31 @@
       "id": "infoblox",
       "display_name": "Infoblox",
       "description": "Sync {product} device inventory into Infoblox DDI via WAPI and discovery CSV import.",
-      "latest_version": "0.7.7",
+      "latest_version": "0.7.8",
       "plugin_api_version": 3,
       "min_app_version": "0.43.11",
-      "download_url": "https://raw.githubusercontent.com/LogicVein-org/lvi-sync-manager-marketplace/main/releases-rc/infoblox-0.7.7.zip",
-      "signature": "1d4bd83f822087caace80c5ac69f860c6a843a58a5bd4c31b05bcb8432aa3bcb528974a287c200e2b21c0f67e4f10149690da0fae305f0e767dcf8fb14d13007"
+      "download_url": "https://raw.githubusercontent.com/LogicVein-org/lvi-sync-manager-marketplace/main/releases-rc/infoblox-0.7.8.zip",
+      "signature": "ddb1ed62c1296db2251a5e6949d70d06ff929b1e8b1507374f77d15be88c68aa885416044cc3c5dc730356e7057c18ce412d9e7ddcee2971d87126679fbbad0f"
     },
     {
       "id": "jira",
       "display_name": "Jira",
       "description": "Raise/resolve Jira issues from {product} alerts, open issues for detected config changes, and sync {product} inventory to Jira Assets (Jira Cloud).",
-      "latest_version": "0.7.11",
+      "latest_version": "0.7.12",
       "plugin_api_version": 3,
       "min_app_version": "0.43.11",
-      "download_url": "https://raw.githubusercontent.com/LogicVein-org/lvi-sync-manager-marketplace/main/releases-rc/jira-0.7.11.zip",
-      "signature": "5ed60b276de910ce1f06936f0ed32bd952992750eb1dca1312008aaaf2d5b863e308561866bc80a4b31e8230422bdad9386bdfdd4d82675a232ea4632c73a402"
+      "download_url": "https://raw.githubusercontent.com/LogicVein-org/lvi-sync-manager-marketplace/main/releases-rc/jira-0.7.12.zip",
+      "signature": "4341f28a2b43b56b966b79d93bb3b0d5564bd4654afa0d0c22bc132d31de89fa823bc98f26d2ea74c8aafbc92597d5fb83b22b1d5f7ef3edb1a1112782a3b504"
     },
     {
       "id": "netbox",
       "display_name": "NetBox",
       "description": "Sync {product} device inventory to NetBox DCIM and IPAM via the NetBox REST API.",
-      "latest_version": "0.9.8",
+      "latest_version": "0.9.9",
       "plugin_api_version": 3,
       "min_app_version": "0.43.11",
-      "download_url": "https://raw.githubusercontent.com/LogicVein-org/lvi-sync-manager-marketplace/main/releases-rc/netbox-0.9.8.zip",
-      "signature": "21ae0046269b3fba78aaf0de56792d6f4adf6a459453ae9aef2ac94676e3c8906e0b586e16a7d68f6e19e4222eb4853429b8be93fd36e894312c0d50d7897e0e"
+      "download_url": "https://raw.githubusercontent.com/LogicVein-org/lvi-sync-manager-marketplace/main/releases-rc/netbox-0.9.9.zip",
+      "signature": "6034ee0866ff74858df4ef817bfad9d70c86f93e33258ad3a72e33116c0497e4d13ce4cb4ac72077cc5e5e19c8d8dbb76065a5cdbc46df6575c55c8d1a8fec0a"
     },
     {
       "id": "phpipam",
@@ -95,11 +95,11 @@
       "id": "snow",
       "display_name": "ServiceNow",
       "description": "Sync {product} device inventory to the ServiceNow CMDB via the Table API, raise/resolve incidents from {product} alerts, open incidents for detected config changes, and push ServiceNow Change Request commands to {product}-managed devices.",
-      "latest_version": "0.18.11",
+      "latest_version": "0.18.12",
       "plugin_api_version": 3,
       "min_app_version": "0.43.11",
-      "download_url": "https://raw.githubusercontent.com/LogicVein-org/lvi-sync-manager-marketplace/main/releases-rc/snow-0.18.11.zip",
-      "signature": "bc485ab7080c3599506400b9edb74a6d23d6a9f8eff155fbd9299b92b4a4503c3a0bc07ec31dfd368f5e8d2f1d82a826d679ef6417bdc49880865cf90bcc3a0e"
+      "download_url": "https://raw.githubusercontent.com/LogicVein-org/lvi-sync-manager-marketplace/main/releases-rc/snow-0.18.12.zip",
+      "signature": "62cbe994e453515d1391cf19fb52b99e34e861371add277b645a8939d31648b2f4fe846cd6b6f3dbafdc7c150ac96149c59bbe360ef399a6d65d05ef41b07a0b"
     }
   ]
 }
