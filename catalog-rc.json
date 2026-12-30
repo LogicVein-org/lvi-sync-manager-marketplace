@@ -15,11 +15,11 @@
       "id": "bluecat_integrity",
       "display_name": "BlueCat Integrity",
       "description": "Compare {product} devices' management IPv4 addresses with one BlueCat Address Manager Configuration and report what is present, missing or ambiguous. Read-only.",
-      "latest_version": "0.1.1",
+      "latest_version": "0.1.2",
       "plugin_api_version": 3,
       "min_app_version": "0.43.18",
-      "download_url": "releases-rc/bluecat_integrity-0.1.1.zip",
-      "signature": "76408f54ed24f909d759697946a35c672ae706fc033e2d1ba146a4875f490774d5d816464237149ca6de6f66c2ac5ad9abe0a03a8af7cd23ee1f7c2b09d82f07"
+      "download_url": "releases-rc/bluecat_integrity-0.1.2.zip",
+      "signature": "7af7d806632ad40474c4b2ae4fd7b2575db2ba3e8da0d6ef3a62df8ba0c946cc51f2cc12ed55f7bbb4b5f678a00d3c2a9cc50151b25d90ad908f01e175707709"
     },
     {
       "id": "cve_feed",
